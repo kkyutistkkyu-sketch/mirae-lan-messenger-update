@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.626",
-    "package":  "MiraeLanMessenger_0.3.626.zip",
-    "sha256":  "1969ea64190e84c2c455dcc3a9b039d8bf041d69ef218c5e4a6c804ab2d2a404",
-    "publishedAtUtc":  "2026-12-01T03:02:08.1756708+00:00",
+    "version":  "0.3.627",
+    "package":  "MiraeLanMessenger_0.3.627.zip",
+    "sha256":  "e6313b2744c8c9b2eed5a58164e606079889ee7105c25cc0555a9b26dfcc540a",
+    "publishedAtUtc":  "2026-12-01T04:12:24.8206705+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "1956d9f5b9276c1a69952c150ac2242201b690ca146f8b13081a5e6066da3099",
-    "releaseNotes":  "v0.3.626\r\n\r\n- 회의실 설정의 저장 실패 검사가 Windows의 UnauthorizedAccessException도 예상된 실패로 처리하도록 수정했습니다.\r\n- 실패 후 임시 파일 정리 및 기존 대상 폴더·내용 보존 검사를 유지·보강했습니다. 실제 설정 저장 코드는 변경하지 않았습니다.\r\n- 오른쪽 제목을 오늘의 회의 일정으로 변경하고 오늘 회의만 시작 시간순으로 표시합니다.\r\n- 오늘 끝난 회의는 종료, 진행 중 회의는 진행 중, 남은 회의는 예정으로 표시합니다. 날짜가 바뀌면 해당 날짜 일정으로 갱신합니다.\r\n- 회의 카드 배경색을 조금 더 연하게 조정합니다.\r\n- 회의명 위·시간 아래를 가운데 정렬하고 작은 테두리·그림자가 있는 색상 카드로 표시합니다.\r\n- 공휴일은 날짜와 이름을 빨간색으로 표시하며, 예약 순환과 관계없이 이름을 유지합니다. 기독탄신일은 크리스마스로 표시합니다.\r\n- 회의별 배경색을 더 선명하게 변경하고 진한 글씨로 가독성을 유지합니다.\r\n- 날짜별 회의명·시간을 기본 4건 표시하고 5건 이상은 자동 순환합니다.\r\n- 회의명 말줄임을 없애고 줄바꿈합니다. 긴 이름은 영역에 맞게 크기를 조정해 표시합니다.\r\n- 같은 부서의 회의도 회의명별로 색상을 구분하고 반복 회의는 같은 색으로 표시합니다.\r\n- 회의실 일정 안내의 날짜와 시계를 확대하고 구분선으로 나누어 표시합니다.\r\n- 실제 이번 주는 밝게 유지하며 전주·다음 주는 조금 어두운 배경으로 구분합니다. 일정 글자와 색상은 선명하게 유지합니다.\r\n- 예약창 하단에 공용 회의 예약하기 탭을 추가했습니다. 회의명·시간·참석자·시작일·종료일·반복 요일을 일괄 지정합니다.\r\n- 매일·평일·요일별 반복을 지원하며 지정 기간의 해당 날짜에 예약을 생성합니다.\r\n- 메시지 전송은 기본 해제입니다. 직접 체크한 경우에만 참석자와 설정된 필수 수신자에게 전체 예약 요약을 보냅니다.\r\n- 장소·시간이 겹치면 해당 날짜를 안내하고 일괄 등록을 중단합니다. 재시도에 의한 중복 등록을 방지합니다.\r\n- 저장 후 기존 회의실 달력과 TV 화면 갱신 및 다른 PC 동기화를 이어갑니다.\r\n- 기존 626 설정·로그인·인증앱·계정·권한·업무 자료를 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.626/MiraeLanMessenger_0.3.626.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.626/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "8cd7aedb0b447b47e40e75e6dae538d9fd348da283a099cffc3a07c4e4be48ad",
+    "releaseNotes":  "v0.3.627\r\n\r\n- 하단 문구를 “회복의 속도를 높이는 재활, 미래병원이 만듭니다”로 변경합니다.\r\n- 오늘 날짜 칸의 연한 파란색 배경을 없애고 굵은 주황색 테두리로 강조합니다.\r\n- 오늘의 회의 일정에서 종료된 회의의 상태는 빨간 배경·흰 글씨의 종료 배너로 표시합니다.\r\n- 회의 카드 배경색을 R1보다 살짝 진하게 조정했습니다. 진한 글씨와 현재 배치는 유지합니다.\r\n- 회의 카드 배경을 거의 흰색에 가까운 색으로 조정하고 회의명·시간을 진한 남색 굵은 글씨로 표시합니다.\r\n- 날짜를 누르면 예약 확인과 등록이 가능하다는 하단 안내 문구와 해당 영역을 삭제합니다.\r\n- 회의 카드 배경색을 더 연하게 조정하고 진한 글씨로 가독성을 유지합니다.\r\n- 공휴일명은 날짜 바로 오른쪽에 빨간색으로 표시합니다. 긴 이름은 오른쪽 영역에서 줄바꿈합니다.\r\n- 오늘의 회의 일정 시간순 표시, 기본 4건, 자동 순환과 공용 회의 반복 예약 기능을 유지합니다.\r\n- Windows 업데이트 준비 중 회의실 설정 저장 실패 검사의 예외 처리 수정도 포함합니다.\r\n- 본체·업데이터·설치 기본 버전·배포 정보는 0.3.627입니다. 기존 설정과 데이터는 유지됩니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.627/MiraeLanMessenger_0.3.627.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.627/MiraeLanMessenger_Setup.exe"
 }
