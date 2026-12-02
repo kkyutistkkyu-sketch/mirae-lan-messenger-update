@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.627",
-    "package":  "MiraeLanMessenger_0.3.627.zip",
-    "sha256":  "e6313b2744c8c9b2eed5a58164e606079889ee7105c25cc0555a9b26dfcc540a",
-    "publishedAtUtc":  "2026-12-01T04:12:24.8206705+00:00",
+    "version":  "0.3.628",
+    "package":  "MiraeLanMessenger_0.3.628.zip",
+    "sha256":  "eb5129697a965e2782edbe140f0a88d6bd90d2f90201efa51960b32a4ea68ee3",
+    "publishedAtUtc":  "2026-12-02T01:30:58.2913679+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "8cd7aedb0b447b47e40e75e6dae538d9fd348da283a099cffc3a07c4e4be48ad",
-    "releaseNotes":  "v0.3.627\r\n\r\n- 하단 문구를 “회복의 속도를 높이는 재활, 미래병원이 만듭니다”로 변경합니다.\r\n- 오늘 날짜 칸의 연한 파란색 배경을 없애고 굵은 주황색 테두리로 강조합니다.\r\n- 오늘의 회의 일정에서 종료된 회의의 상태는 빨간 배경·흰 글씨의 종료 배너로 표시합니다.\r\n- 회의 카드 배경색을 R1보다 살짝 진하게 조정했습니다. 진한 글씨와 현재 배치는 유지합니다.\r\n- 회의 카드 배경을 거의 흰색에 가까운 색으로 조정하고 회의명·시간을 진한 남색 굵은 글씨로 표시합니다.\r\n- 날짜를 누르면 예약 확인과 등록이 가능하다는 하단 안내 문구와 해당 영역을 삭제합니다.\r\n- 회의 카드 배경색을 더 연하게 조정하고 진한 글씨로 가독성을 유지합니다.\r\n- 공휴일명은 날짜 바로 오른쪽에 빨간색으로 표시합니다. 긴 이름은 오른쪽 영역에서 줄바꿈합니다.\r\n- 오늘의 회의 일정 시간순 표시, 기본 4건, 자동 순환과 공용 회의 반복 예약 기능을 유지합니다.\r\n- Windows 업데이트 준비 중 회의실 설정 저장 실패 검사의 예외 처리 수정도 포함합니다.\r\n- 본체·업데이터·설치 기본 버전·배포 정보는 0.3.627입니다. 기존 설정과 데이터는 유지됩니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.627/MiraeLanMessenger_0.3.627.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.627/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "9d0fd0b15b9cb069ddd90b238906c44fd14516fe0a6b77e7299945d830ac7453",
+    "releaseNotes":  "v0.3.628\r\n\r\n- TEST를 작업치료평가·운동치료평가로 구분하여 회진표·그랜드라운딩 화면과 출력에 표시\r\n- 평가 위치는 환자전체시간표의 같은 시간·같은 치료 항목 위치를 우선 연결\r\n- 날짜별 실별 시간표의 연차·휴가 범례 및 회색 비활성 배정을 제외하여 중복 경고 방지\r\n- PT 환자명에 붙은 TEST·M·G 표식을 분리하고 동명이인 A·B 표기는 유지\r\n- 날짜 제목에 연도만 있는 PT 시트는 시트명 월일·요일을 검증하여 연결\r\n- 실제 중복 경고에는 양쪽 치료사 이름과 치료 위치를 함께 표시\r\n- 627 R3 회의실 일정 화면 및 기존 기능 유지, 본체·업데이터·설치 버전을 628로 통일",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.628/MiraeLanMessenger_0.3.628.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.628/MiraeLanMessenger_Setup.exe"
 }
