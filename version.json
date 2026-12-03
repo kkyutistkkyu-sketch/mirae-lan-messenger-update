@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.628",
-    "package":  "MiraeLanMessenger_0.3.628.zip",
-    "sha256":  "eb5129697a965e2782edbe140f0a88d6bd90d2f90201efa51960b32a4ea68ee3",
-    "publishedAtUtc":  "2026-12-02T01:30:58.2913679+00:00",
+    "version":  "0.3.629",
+    "package":  "MiraeLanMessenger_0.3.629.zip",
+    "sha256":  "c9448c124da4d9887c11b782d02891c557ed81325153a01a77ad9982313f3c74",
+    "publishedAtUtc":  "2026-12-03T03:17:06.7258183+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "9d0fd0b15b9cb069ddd90b238906c44fd14516fe0a6b77e7299945d830ac7453",
-    "releaseNotes":  "v0.3.628\r\n\r\n- TEST를 작업치료평가·운동치료평가로 구분하여 회진표·그랜드라운딩 화면과 출력에 표시\r\n- 평가 위치는 환자전체시간표의 같은 시간·같은 치료 항목 위치를 우선 연결\r\n- 날짜별 실별 시간표의 연차·휴가 범례 및 회색 비활성 배정을 제외하여 중복 경고 방지\r\n- PT 환자명에 붙은 TEST·M·G 표식을 분리하고 동명이인 A·B 표기는 유지\r\n- 날짜 제목에 연도만 있는 PT 시트는 시트명 월일·요일을 검증하여 연결\r\n- 실제 중복 경고에는 양쪽 치료사 이름과 치료 위치를 함께 표시\r\n- 627 R3 회의실 일정 화면 및 기존 기능 유지, 본체·업데이터·설치 버전을 628로 통일",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.628/MiraeLanMessenger_0.3.628.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.628/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "4cf136826ea5f5b2958c9d461ea354f0b85ef43a1ae84baba20ebf7edd0a41f1",
+    "releaseNotes":  "v0.3.629\r\n\r\n- 시간표 미변경 시 전체 파일 목록·변경 이력 대신 짧은 확인 응답 전송\r\n- 파일 변경뿐 아니라 이력·중계기 변경도 감지하며 기존 3초 자동 확인 유지\r\n- 보조 중계기 전환·기존 버전 호환·암호화 및 무결성 검증 유지\r\n- 노트북 미니 테마 추가: 작은 창·낮은 상하단·스크롤 없는 좌측 메뉴\r\n- 노트북 미니와 기존 미니·기본 테마의 창 크기 및 위치를 별도로 저장\r\n- 628 치료평가·휴가 배정 구분 및 기존 회의실·관리자 기능 유지",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.629/MiraeLanMessenger_0.3.629.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.629/MiraeLanMessenger_Setup.exe"
 }
