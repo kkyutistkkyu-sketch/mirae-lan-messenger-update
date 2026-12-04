@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.629",
-    "package":  "MiraeLanMessenger_0.3.629.zip",
-    "sha256":  "c9448c124da4d9887c11b782d02891c557ed81325153a01a77ad9982313f3c74",
-    "publishedAtUtc":  "2026-12-03T03:17:06.7258183+00:00",
+    "version":  "0.3.630",
+    "package":  "MiraeLanMessenger_0.3.630.zip",
+    "sha256":  "24f5c23922e9e45b19b413c747686f356b16b9f5849c7c6010c2c3f69f55b778",
+    "publishedAtUtc":  "2026-12-04T01:30:54.6943727+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "4cf136826ea5f5b2958c9d461ea354f0b85ef43a1ae84baba20ebf7edd0a41f1",
-    "releaseNotes":  "v0.3.629\r\n\r\n- 시간표 미변경 시 전체 파일 목록·변경 이력 대신 짧은 확인 응답 전송\r\n- 파일 변경뿐 아니라 이력·중계기 변경도 감지하며 기존 3초 자동 확인 유지\r\n- 보조 중계기 전환·기존 버전 호환·암호화 및 무결성 검증 유지\r\n- 노트북 미니 테마 추가: 작은 창·낮은 상하단·스크롤 없는 좌측 메뉴\r\n- 노트북 미니와 기존 미니·기본 테마의 창 크기 및 위치를 별도로 저장\r\n- 628 치료평가·휴가 배정 구분 및 기존 회의실·관리자 기능 유지",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.629/MiraeLanMessenger_0.3.629.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.629/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "073cb8428814369aba0a2f0bf4b4444987da8b6f53e645ecac7594ef1c189370",
+    "releaseNotes":  "v0.3.630\r\n\r\n- 📌 등 이모지가 포함된 메시지의 마우스 드래그 선택 지원\r\n- 검색어 강조 중인 메시지도 문장 선택 및 복사 지원\r\n- 선택 영역을 Ctrl+C로 복사할 때 컬러 이모지를 원래 문자로 복원\r\n- 이모지 뒤의 숨은 문자를 제거하고 선택 영역에 해당하는 문자만 복사\r\n- 본체·업데이터·설치 버전 및 업데이트 이력을 630으로 변경\r\n- 기존 629의 시간표 통신 최적화·노트북 미니 및 나머지 기능 유지",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.630/MiraeLanMessenger_0.3.630.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.630/MiraeLanMessenger_Setup.exe"
 }
