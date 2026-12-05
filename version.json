@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.631",
-    "package":  "MiraeLanMessenger_0.3.631.zip",
-    "sha256":  "5ac7932dcf3b02eed573c446baf81cd6bd0be0f578b8f7a72575fff463363dd5",
-    "publishedAtUtc":  "2026-12-05T10:07:57.6565757+00:00",
+    "version":  "0.3.632",
+    "package":  "MiraeLanMessenger_0.3.632.zip",
+    "sha256":  "0a6e37b5bd8784fa01556e3616388cb089b1238869f6525e7b8f460ac0285e18",
+    "publishedAtUtc":  "2026-12-05T10:38:35.2153058+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "045e64d023e27566ad999ce31a2e4aaabc7f817ce95e5dc7267dba53d11b33d6",
-    "releaseNotes":  "v0.3.631\r\n\r\n- 월별 기록에는 가장 마지막에 수정한 작업자 한 명만 표시\r\n- 열 이름을 마지막 수정자 / 마지막 수정 일시로 정리, 이름 전체 표시 유지\r\n- 12월 기록 보존 및 1월 작성·수정 후 월별 조회·재시작·통신 재연결 검사 보강\r\n- RM별 구분 색상과 월별 데이터 분리 저장 유지",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.631/MiraeLanMessenger_0.3.631.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.631/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "b3a05e5fbfa2e4c23785d5eb6a1d0af6ccd29ffa3836bc90453682cb4c47d1a2",
+    "releaseNotes":  "v0.3.632\r\n\r\n- 631 R9의 기능과 수정 내용을 그대로 유지하고 배포 버전을 632로 변경\r\n- 본체·업데이터·설치 프로그램 버전 및 업데이트 파일 경로를 0.3.632로 통일\r\n- 마지막 수정자 한 명 전체 표시와 RM별 구분 색상 유지\r\n- 월별 누적 기록 보존, 독립 창, 카톡 문구 수정 저장 유지",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.632/MiraeLanMessenger_0.3.632.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.632/MiraeLanMessenger_Setup.exe"
 }
