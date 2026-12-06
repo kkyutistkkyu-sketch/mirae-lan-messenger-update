@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.632",
-    "package":  "MiraeLanMessenger_0.3.632.zip",
-    "sha256":  "0a6e37b5bd8784fa01556e3616388cb089b1238869f6525e7b8f460ac0285e18",
-    "publishedAtUtc":  "2026-12-05T10:38:35.2153058+00:00",
+    "version":  "0.3.633",
+    "package":  "MiraeLanMessenger_0.3.633.zip",
+    "sha256":  "6f8e928ca29fa8cf322a45e4293d97fe96e5f287b588afa9c072a30216af7764",
+    "publishedAtUtc":  "2026-12-06T23:47:36.7182451+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "b3a05e5fbfa2e4c23785d5eb6a1d0af6ccd29ffa3836bc90453682cb4c47d1a2",
-    "releaseNotes":  "v0.3.632\r\n\r\n- 631 R9의 기능과 수정 내용을 그대로 유지하고 배포 버전을 632로 변경\r\n- 본체·업데이터·설치 프로그램 버전 및 업데이트 파일 경로를 0.3.632로 통일\r\n- 마지막 수정자 한 명 전체 표시와 RM별 구분 색상 유지\r\n- 월별 누적 기록 보존, 독립 창, 카톡 문구 수정 저장 유지",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.632/MiraeLanMessenger_0.3.632.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.632/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "cf7a1a24a703380f132c3b83ea2eb246bac4acc248ebb0bdff19c2d67739834b",
+    "releaseNotes":  "v0.3.633\r\n\r\n- 3층·10층 환자전체시간표의 외래 시트에서 환자가 누락되던 문제 수정\r\n- 치료위치 열이 없는 외래 전용 요일 서식(C/F/I/L/O/R) 읽기 지원\r\n- 맨 왼쪽 최신 시간표만 반영하고 오른쪽 과거 시간표는 제외\r\n- 기존 입원 서식과 외래 버튼·주치의·상태 필터 유지\r\n- 외래 자동저장·최종 확인·카톡 정리·월별 보관 유지",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.633/MiraeLanMessenger_0.3.633.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.633/MiraeLanMessenger_Setup.exe"
 }
