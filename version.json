@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.636",
-    "package":  "MiraeLanMessenger_0.3.636.zip",
-    "sha256":  "acead1d4912af8b2c82408731618989e7eac46cda6874c9af6f6929a6f401212",
-    "publishedAtUtc":  "2026-12-07T05:20:58.3807519+00:00",
+    "version":  "0.3.637",
+    "package":  "MiraeLanMessenger_0.3.637.zip",
+    "sha256":  "4f79e46a379367f6e580b0bc296564f8e6a8054cb985c752e49f189cb46a1242",
+    "publishedAtUtc":  "2026-12-07T06:08:13.5402158+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "e8fca8ff7ac85075c5ac62555a181dfd100b5a206a61294e24bf1b58c91a9e76",
-    "releaseNotes":  "v0.3.636\r\n\r\n- 모든 사용자 PC에서 636을 처음 실행하면 기존 공지를 한 번만 읽음 처리합니다. 신규 강조도 함께 해제합니다.\r\n- 첫 적용 시각을 DB에 보관하여, 나중에 수신되는 그 이전 공지도 미열람으로 다시 쌓이지 않습니다. 이후 로그인마다 최근 공지 전체를 읽음 처리하지는 않습니다.\r\n- 접속 전 미확인 공지는 한 번의 요약 창으로 모읍니다. 늦게 도착한 과거 공지는 열린 요약 창에 반영하며, 창을 닫은 뒤에는 새 요약 창을 띄우지 않습니다.\r\n- 게시 후 30일이 지난 공지는 자동 읽음 처리합니다. 시작·수신 및 실행 중 시간별 점검에 적용하며 본문·사진·첨부는 보존합니다.\r\n- 요약에서 ‘열기’를 누르면 해당 공지를 읽음 처리하고 상세 내용을 엽니다. 단순 닫기는 최근 공지를 읽음 처리하지 않습니다.\r\n- 접속 이후 새로 작성·수정된 공지 알림은 유지합니다. 대화 메시지·게시판·기능 안내의 읽음 상태는 이번 일괄 처리 대상에서 제외합니다.\r\n- 635 R2까지의 기본 최대화·제외 환자 전체 표시·시간표 자동 연결·인센티브 수정 기능을 유지합니다.\r\n- 636 최초 적용 시 기본 테마를 미니모드 메신저로 변경합니다. 설정에서 ‘기본 테마 · 기본 메신저’를 선택하면 기존 기본 화면으로 돌아가며, 선택은 이후 실행·업데이트에도 유지됩니다.\r\n- 일반 미니모드 기본 크기는 540×850, 최소 크기는 540×815입니다. 일정표 390 너비를 합하면 약 930×850입니다. 기존 721 높이·최대화 상태는 최초 적용 시 새 기본 크기로 변경하며 이후 사용자 크기는 유지합니다. Windows 배율에 따른 논리 화면 단위(DIP) 기준입니다.\r\n- 일반 미니모드의 왼쪽 메뉴 내부 스크롤을 없애고 최소 높이로 메뉴 공간을 확보합니다. 별도 노트북 미니 테마는 유지합니다.\r\n- 일정표는 각 새 버전을 처음 실행할 때 고정(ON) 상태로 열립니다. 사용자가 X 또는 일정표 버튼으로 닫으면 고정을 해제해 같은 버전 재실행 시 닫힌 상태를 유지하고, 다음 업데이트 적용 때 다시 기본 고정됩니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.636/MiraeLanMessenger_0.3.636.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.636/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "15292add3e88882b0399df1b7575137e68126893149d54bd905b0af8e2416c99",
+    "releaseNotes":  "v0.3.637\r\n\r\n- 환자 경과 및 특이사항 왼쪽 주치의에 IM2를 복원합니다. 기존 IM2 보고 대상과 수신자 연결을 유지합니다. 작업치료 평가 오류 확인은 RM만 표시합니다.\r\n- 관리자 로그인 화면을 통일된 카드·입력란·버튼·단계 표시로 변경합니다. 인증코드·앱 연결·완료 화면에도 적용하며 기존 로그인 및 권한 검증은 유지합니다.\r\n- 휴가 구분 아래 시작일과 종료일을 나란히 배치합니다. 신규 연차 사용일과 휴가 시작일·종료일은 한국 기준 오늘 날짜입니다. 특정 날짜를 눌러 등록하면 선택 날짜를 사용하고, 기존 기록 수정 시 저장된 날짜를 유지합니다.\r\n- 이번 달 연차·휴가·공가 내역은 최근 등록부터 표시합니다. 새 기록은 등록 시각을 보관하고 기존 직접/셀 등록은 ID에 남은 등록 시각을 사용합니다. 시각 정보가 없는 원본 가져오기 기록은 뒤에 표시합니다. 수정은 최초 등록 시각을 유지합니다.\r\n- 치료통계의 신혼여행 등 공가 사유가 줄바꿈되지 않도록 변경합니다.\r\n- 636 공지 정리·미니모드 기본·최소 크기·버전별 일정표 고정, 635 전체 업무·자동 시간표·저장·백업 기능을 유지합니다. 오프라인 HTML에도 전체 업무 변경사항을 동일 반영합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.637/MiraeLanMessenger_0.3.637.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.637/MiraeLanMessenger_Setup.exe"
 }
