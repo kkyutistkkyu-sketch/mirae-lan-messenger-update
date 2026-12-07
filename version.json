@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.637",
-    "package":  "MiraeLanMessenger_0.3.637.zip",
-    "sha256":  "4f79e46a379367f6e580b0bc296564f8e6a8054cb985c752e49f189cb46a1242",
-    "publishedAtUtc":  "2026-12-07T06:08:13.5402158+00:00",
+    "version":  "0.3.638",
+    "package":  "MiraeLanMessenger_0.3.638.zip",
+    "sha256":  "a5a125867bfdd674ca65871f6a04d0a0f4afb8167d3e6b8a7e8f4892f4b83835",
+    "publishedAtUtc":  "2026-12-07T10:14:07.4408053+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "15292add3e88882b0399df1b7575137e68126893149d54bd905b0af8e2416c99",
-    "releaseNotes":  "v0.3.637\r\n\r\n- 환자 경과 및 특이사항 왼쪽 주치의에 IM2를 복원합니다. 기존 IM2 보고 대상과 수신자 연결을 유지합니다. 작업치료 평가 오류 확인은 RM만 표시합니다.\r\n- 관리자 로그인 화면을 통일된 카드·입력란·버튼·단계 표시로 변경합니다. 인증코드·앱 연결·완료 화면에도 적용하며 기존 로그인 및 권한 검증은 유지합니다.\r\n- 휴가 구분 아래 시작일과 종료일을 나란히 배치합니다. 신규 연차 사용일과 휴가 시작일·종료일은 한국 기준 오늘 날짜입니다. 특정 날짜를 눌러 등록하면 선택 날짜를 사용하고, 기존 기록 수정 시 저장된 날짜를 유지합니다.\r\n- 이번 달 연차·휴가·공가 내역은 최근 등록부터 표시합니다. 새 기록은 등록 시각을 보관하고 기존 직접/셀 등록은 ID에 남은 등록 시각을 사용합니다. 시각 정보가 없는 원본 가져오기 기록은 뒤에 표시합니다. 수정은 최초 등록 시각을 유지합니다.\r\n- 치료통계의 신혼여행 등 공가 사유가 줄바꿈되지 않도록 변경합니다.\r\n- 636 공지 정리·미니모드 기본·최소 크기·버전별 일정표 고정, 635 전체 업무·자동 시간표·저장·백업 기능을 유지합니다. 오프라인 HTML에도 전체 업무 변경사항을 동일 반영합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.637/MiraeLanMessenger_0.3.637.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.637/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "1afffffc0ff3e17d4df671db8a00ac277cf942d0a73cf071c14a1cce15a2f492",
+    "releaseNotes":  "v0.3.638\r\n\r\n- 작업치료 평가 오류의 카톡 정리 창은 매번 미확인만 기본 표시합니다. 최종확인 완료 항목은 기본 문서와 복사 문구에서 제외합니다.\r\n- 상단에 미확인만 / 최종확인 포함 체크 버튼을 배치합니다. 하나의 범위를 선택하며, 최종확인 포함을 선택하면 미확인과 확인 완료가 함께 표시됩니다. 표시 건수도 안내합니다.\r\n- 체크 버튼의 선택·호버·키보드 포커스·비활성 상태를 구분합니다. 문구를 수정한 동안에는 필터 전환을 잠가 수정 내용 유실을 방지합니다.\r\n- 문서 편집·수정 내용 저장·원본 반영·충돌 보호 및 RM별 문구 형식을 유지합니다. 월별 누적 원본 기록은 삭제하지 않습니다.\r\n- 637까지의 내과 보고 복원·관리자 로그인 디자인·휴가 등록·통계 한 줄 표시·636 공지 및 미니모드 정책은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.638/MiraeLanMessenger_0.3.638.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.638/MiraeLanMessenger_Setup.exe"
 }
