@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.633",
-    "package":  "MiraeLanMessenger_0.3.633.zip",
-    "sha256":  "6f8e928ca29fa8cf322a45e4293d97fe96e5f287b588afa9c072a30216af7764",
-    "publishedAtUtc":  "2026-12-06T23:47:36.7182451+00:00",
+    "version":  "0.3.634",
+    "package":  "MiraeLanMessenger_0.3.634.zip",
+    "sha256":  "83d2150ef513b3019c30d0505c45149569f6b9fdde12f35fea05f6fb0ac017f4",
+    "publishedAtUtc":  "2026-12-07T03:14:56.1676663+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "cf7a1a24a703380f132c3b83ea2eb246bac4acc248ebb0bdff19c2d67739834b",
-    "releaseNotes":  "v0.3.633\r\n\r\n- 3층·10층 환자전체시간표의 외래 시트에서 환자가 누락되던 문제 수정\r\n- 치료위치 열이 없는 외래 전용 요일 서식(C/F/I/L/O/R) 읽기 지원\r\n- 맨 왼쪽 최신 시간표만 반영하고 오른쪽 과거 시간표는 제외\r\n- 기존 입원 서식과 외래 버튼·주치의·상태 필터 유지\r\n- 외래 자동저장·최종 확인·카톡 정리·월별 보관 유지",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.633/MiraeLanMessenger_0.3.633.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.633/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "5d98d914c38c8e9cdf7bcdc0be7a76484b0b6ccddbfc897e964e89b103c0d434",
+    "releaseNotes":  "v0.3.634\r\n\r\n- 미래워크 평가 오류 확인 아래 부서장 전체 업무 추가\r\n- 관리자 및 권한·배치의 부서장 전체 업무 승인 사용자만 사용\r\n- 제공된 v43 HTML과 2026-12-07 백업(16개월)을 초기 공유 자료로 통합\r\n- 서버 SQLite 저장, 메신저 암호화 임시저장, 통신 복구 후 재전송\r\n- 여러 PC의 동시 수정 충돌 감지 및 내 자료 백업 후 서버 자료 불러오기\r\n- 추가근무·CS의 기존 저장 항목도 공유 저장 경로에 통합\r\n- 633 R2 외래 시간표 읽기 및 기존 평가 오류 기능 유지\r\n- JSON 백업 다운로드 유지 및 오프라인 HTML과 상호 복원 지원\r\n- 평가 오류 확인 F2 / Ctrl+F 검색창 이동·검색어 전체 선택\r\n- 부서장 업무 제목 오른쪽에 백업·새로고침 배치, 아이콘·둥근 버튼·저장 상태를 하나의 상단 줄로 통합\r\n- R3: 자동 추가되던 상단 파란 배너 제거, 흰색 제목줄의 창 제어·백업·새로고침 유지\r\n- R4: 토요일 정규 종일근무(S)에서 기준 타임 달성 시 타임 인센티브에 포함합니다. 추가근무·공휴일의 별도 수당 및 평일 평균 산식은 유지합니다.\r\n- R4: 인센티브 화면·상세·확인표·엑셀에 같은 계산을 적용하고 수당 제외 목록에서도 정규 토요일을 제외합니다.\r\n- R4: 근무표·치료통계 날짜 행을 화면 스크롤 시 고정합니다. 인쇄는 기존 표 흐름을 유지합니다.\r\n- R4: 수정된 오프라인 HTML을 함께 제공합니다. 저장된 치료 건수와 월별 기록을 변경하지 않고 다시 계산합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.634/MiraeLanMessenger_0.3.634.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.634/MiraeLanMessenger_Setup.exe"
 }
