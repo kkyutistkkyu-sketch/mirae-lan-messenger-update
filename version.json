@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.638",
-    "package":  "MiraeLanMessenger_0.3.638.zip",
-    "sha256":  "a5a125867bfdd674ca65871f6a04d0a0f4afb8167d3e6b8a7e8f4892f4b83835",
-    "publishedAtUtc":  "2026-12-07T10:14:07.4408053+00:00",
+    "version":  "0.3.639",
+    "package":  "MiraeLanMessenger_0.3.639.zip",
+    "sha256":  "dca31fe345b9c7db890b7a68f8fc412eee85af9ee702fb3aab6b46bb20dc2b1a",
+    "publishedAtUtc":  "2026-12-08T02:22:22.3647607+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "1afffffc0ff3e17d4df671db8a00ac277cf942d0a73cf071c14a1cce15a2f492",
-    "releaseNotes":  "v0.3.638\r\n\r\n- 작업치료 평가 오류의 카톡 정리 창은 매번 미확인만 기본 표시합니다. 최종확인 완료 항목은 기본 문서와 복사 문구에서 제외합니다.\r\n- 상단에 미확인만 / 최종확인 포함 체크 버튼을 배치합니다. 하나의 범위를 선택하며, 최종확인 포함을 선택하면 미확인과 확인 완료가 함께 표시됩니다. 표시 건수도 안내합니다.\r\n- 체크 버튼의 선택·호버·키보드 포커스·비활성 상태를 구분합니다. 문구를 수정한 동안에는 필터 전환을 잠가 수정 내용 유실을 방지합니다.\r\n- 문서 편집·수정 내용 저장·원본 반영·충돌 보호 및 RM별 문구 형식을 유지합니다. 월별 누적 원본 기록은 삭제하지 않습니다.\r\n- 637까지의 내과 보고 복원·관리자 로그인 디자인·휴가 등록·통계 한 줄 표시·636 공지 및 미니모드 정책은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.638/MiraeLanMessenger_0.3.638.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.638/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "67cc0dd2fdaf23eed8e33a82eb81613e12110a4af4b930e8cddf9c37b76f76aa",
+    "releaseNotes":  "v0.3.639\r\n\r\n- 회색 연차·반차 칸에 환자명이 남아 있다는 이유로 대체 완료를 추정하거나 대체 누락 경고를 만들지 않습니다. 빨간색이 아닌 회색 미대체도 정상적으로 제외합니다.\r\n- 원래 타임과 대체 타임이 달라도 실제 배정된 시간에 치료를 반영합니다. 권용규 10:15 원본은 제외하고 10:50 장한아 배정을 유지합니다.\r\n- 연보라색은 복사된 실제 치료에도 쓰이므로 단독 연보라 배정을 무조건 제외하지 않습니다. 황창호 13:00 B-14를 반영합니다. 동일 환자·시간·치료·위치의 복사본은 한 번만 반영합니다.\r\n- 빨간 환자명의 명시적인 미대체 제외, OT 연차·반차 제외, 핑크 비회복기 유지 및 실제 활성 배정의 충돌 검사는 유지합니다.\r\n- 실제 배정 간 충돌·등록번호 누락·서로 다른 복사 위치는 계속 확인 필요로 표시합니다.\r\n- 원본 엑셀과 저장 데이터를 변경하지 않습니다. 회진표 및 그랜드 라운딩의 공통 화면/출력에 적용합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.639/MiraeLanMessenger_0.3.639.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.639/MiraeLanMessenger_Setup.exe"
 }
