@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.647",
-    "package":  "MiraeLanMessenger_0.3.647.zip",
-    "sha256":  "5538471f2d53e6a51da04bd562cfa240238e88f13a70277c6f5c57ee94bf1cc1",
-    "publishedAtUtc":  "2026-12-09T01:51:56.2876537+00:00",
+    "version":  "0.3.649",
+    "package":  "MiraeLanMessenger_0.3.649.zip",
+    "sha256":  "ef99f2b99295e034def26f080edcdcbd1eb52f4890b3e11b62c85ab3cf77a301",
+    "publishedAtUtc":  "2026-12-09T02:45:34.8295047+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "1b39b2dd548aee6343aaab4166e512f88940bf3a8d1a5199b0a4ac806dd2341d",
-    "releaseNotes":  "v0.3.647\r\n\r\n- 외래진료·RM OFF·그랜드라운딩 위 구분선을 제거했습니다.\r\n- 일정표를 켜둔 PC에서는 정상 자동 업데이트 확인 주기를 5분에서 30초로 단축합니다.\r\n- 일정표만 표시 중인 경우에는 활성 창으로 인한 유휴 대기를 하지 않고 준비된 업데이트로 전환합니다.\r\n- 예약 입력·상세·설정·우클릭 메뉴·삭제 확인 중에는 기존 입력 대기 규칙을 유지합니다.\r\n- 업데이트 전 창 위치와 전체화면 상태를 저장하고, 재시작 후 기존 복원 경로로 다시 엽니다.\r\n- 자동 업데이트 사용 여부 설정은 변경하지 않습니다. 자동 업데이트가 꺼져 있으면 켜야 합니다.\r\n- 다운로드/검증 실패의 재시도 간격과 사용 권한은 유지합니다.\r\n- 사용자 PC에서 발생한 원인은 실행 로그가 없어 확정하지 못했습니다. 수동 성공만으로 전체화면 차단 여부는 단정할 수 없습니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.647/MiraeLanMessenger_0.3.647.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.647/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "008631a13b914eea4af02834f6e5e22c4360b2fa411d231241e3c9a022711195",
+    "releaseNotes":  "v0.3.649\r\n\r\n- 화면 보호기 기본값을 꺼짐으로 변경했습니다. 사용자가 설정에서 켜야 동작합니다.\r\n- 648의 자동 활성화 값과 사용자 선택을 구분할 기록이 없으므로, 이전 설정은 이번 업데이트 때 한 번 꺼짐으로 전환합니다. 사용하려면 설정에서 다시 켜주세요. 이후 저장한 선택은 재시작/업데이트에도 유지합니다.\r\n- 대기 시간 기본 1분과 1분·3분·5분·10분·직접 입력(1~120분)은 유지합니다.\r\n- 회의·교육·행사 예약하기 제목 바로 아래에 일반 예약·공용 회의 예약·행사 일정 등록 탭을 배치했습니다.\r\n- 세 탭 균등 폭, 선택 강조선 및 기존 폼/저장 기능은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.649/MiraeLanMessenger_0.3.649.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.649/MiraeLanMessenger_Setup.exe"
 }
