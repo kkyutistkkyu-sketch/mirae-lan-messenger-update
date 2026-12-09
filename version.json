@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.640",
-    "package":  "MiraeLanMessenger_0.3.640.zip",
-    "sha256":  "89bbf8de70b6189b0ace4614b8135dac53adad9afc79dea00393685e4e7c9e4d",
-    "publishedAtUtc":  "2026-12-08T04:12:55.3808584+00:00",
+    "version":  "0.3.643",
+    "package":  "MiraeLanMessenger_0.3.643.zip",
+    "sha256":  "9a82fafa03a85ea1bc4905e754b839170f26a0a4eb7e8d05e9a1aaca97a381b3",
+    "publishedAtUtc":  "2026-12-08T23:48:40.3240781+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "1ac4f27f5b7ef3d07b079f3e912aec9f6483d6106776331971099b7a0c3f233b",
-    "releaseNotes":  "v0.3.640\r\n\r\n- PT에서 같은 환자·시간·치료 종류·층·위치가 여러 치료사 아래 기록된 경우 환자 치료 한 건으로 표시합니다. 색상이나 치료사 순서에 의존하지 않습니다.\r\n- 김경숙 15:20 나-24, 이경림 08:30 나-29, 최윤석 11:25 나-31의 동일 치료 복사 기록이 충돌로 나오지 않도록 수정했습니다.\r\n- 윤보란 선생님을 연차자로 지정하거나 이름으로 제외하지 않습니다. 연한 회색 EEEEEE는 기존 연차 회색 범위 밖이며 정상 단독 치료를 유지합니다.\r\n- 실제 담당자를 복사 기록만으로 확정할 수 없으면 임의로 한 사람을 지정하지 않습니다. 환자의 치료 시간·위치는 동일하게 유지합니다.\r\n- 서로 다른 치료 종류·위치·층, 위치가 없는 중복 기록은 기존처럼 확인합니다. 등록번호 미입력 안내도 유지합니다.\r\n- 실제 대체 시간 반영, 빨간 환자명 미대체 제외, OT 연차·반차 제외, 핑크 비회복기 치료 및 기존 기능을 유지합니다.\r\n- 원본 엑셀과 저장 자료를 변경하지 않습니다. 회진표·그랜드 라운딩 공통 조회와 출력에 적용합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.640/MiraeLanMessenger_0.3.640.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.640/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "cfa4c06ff2a23e62830bcc4239401038ba902e4814724432b7d0400e60686b58",
+    "releaseNotes":  "v0.3.643\r\n\r\n- 외진 등록·일괄 등록, 입퇴원 등록, 전동·전실 선택에서 4병동을 다시 표시합니다.\r\n- 4병동만 숨기던 편집창 스타일을 제거했습니다.\r\n- 새 재원 집계의 기본 운영 병동에 4병동을 포함합니다.\r\n- 예전 재원 집계 설정은 읽을 때 한 번 4병동을 포함하도록 전환합니다. 이후 저장한 병동 선택은 유지합니다.\r\n- 4병동 호실·병상 수는 추측하지 않습니다. 환자는 집계하되 정원 미등록 안내를 표시합니다.\r\n- 조회·출력의 기존 4병동 항목과 병동별 권한은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.643/MiraeLanMessenger_0.3.643.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.643/MiraeLanMessenger_Setup.exe"
 }
