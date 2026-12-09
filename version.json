@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.643",
-    "package":  "MiraeLanMessenger_0.3.643.zip",
-    "sha256":  "9a82fafa03a85ea1bc4905e754b839170f26a0a4eb7e8d05e9a1aaca97a381b3",
-    "publishedAtUtc":  "2026-12-08T23:48:40.3240781+00:00",
+    "version":  "0.3.646",
+    "package":  "MiraeLanMessenger_0.3.646.zip",
+    "sha256":  "7c1dbd89a04556ed82c3b73ccc935c51e77c26b224297d12951c6e836f7c00dd",
+    "publishedAtUtc":  "2026-12-09T01:13:22.1903645+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "cfa4c06ff2a23e62830bcc4239401038ba902e4814724432b7d0400e60686b58",
-    "releaseNotes":  "v0.3.643\r\n\r\n- 외진 등록·일괄 등록, 입퇴원 등록, 전동·전실 선택에서 4병동을 다시 표시합니다.\r\n- 4병동만 숨기던 편집창 스타일을 제거했습니다.\r\n- 새 재원 집계의 기본 운영 병동에 4병동을 포함합니다.\r\n- 예전 재원 집계 설정은 읽을 때 한 번 4병동을 포함하도록 전환합니다. 이후 저장한 병동 선택은 유지합니다.\r\n- 4병동 호실·병상 수는 추측하지 않습니다. 환자는 집계하되 정원 미등록 안내를 표시합니다.\r\n- 조회·출력의 기존 4병동 항목과 병동별 권한은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.643/MiraeLanMessenger_0.3.643.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.643/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "627f80abefff5af886ee54a69aa1af617ec6c61dce1bf5a07cdeac9a1f45c05a",
+    "releaseNotes":  "v0.3.646\r\n\r\n- 시간을 지정하지 않은 행사는 달력에 행사명만 표시합니다.\r\n- 시간 미지정 문구와 해당 시간 줄의 여백을 제거했습니다. 우측 일정 카드에도 동일 적용합니다.\r\n- 시간을 지정한 행사와 일반/공용 회의는 기존 시간 표시를 유지합니다.\r\n- 저장 데이터, 상세 화면의 시간 상태, 우클릭 삭제 및 긴 제목 표시 기능은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.646/MiraeLanMessenger_0.3.646.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.646/MiraeLanMessenger_Setup.exe"
 }
