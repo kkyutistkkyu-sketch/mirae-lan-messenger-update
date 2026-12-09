@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.649",
-    "package":  "MiraeLanMessenger_0.3.649.zip",
-    "sha256":  "ef99f2b99295e034def26f080edcdcbd1eb52f4890b3e11b62c85ab3cf77a301",
-    "publishedAtUtc":  "2026-12-09T02:45:34.8295047+00:00",
+    "version":  "0.3.650",
+    "package":  "MiraeLanMessenger_0.3.650.zip",
+    "sha256":  "d7e24a4b5c658b581036cd2bebff62fb630a7e1cc91bd148e301f8149165e6ab",
+    "publishedAtUtc":  "2026-12-09T03:41:54.9897849+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "008631a13b914eea4af02834f6e5e22c4360b2fa411d231241e3c9a022711195",
-    "releaseNotes":  "v0.3.649\r\n\r\n- 화면 보호기 기본값을 꺼짐으로 변경했습니다. 사용자가 설정에서 켜야 동작합니다.\r\n- 648의 자동 활성화 값과 사용자 선택을 구분할 기록이 없으므로, 이전 설정은 이번 업데이트 때 한 번 꺼짐으로 전환합니다. 사용하려면 설정에서 다시 켜주세요. 이후 저장한 선택은 재시작/업데이트에도 유지합니다.\r\n- 대기 시간 기본 1분과 1분·3분·5분·10분·직접 입력(1~120분)은 유지합니다.\r\n- 회의·교육·행사 예약하기 제목 바로 아래에 일반 예약·공용 회의 예약·행사 일정 등록 탭을 배치했습니다.\r\n- 세 탭 균등 폭, 선택 강조선 및 기존 폼/저장 기능은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.649/MiraeLanMessenger_0.3.649.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.649/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "1acb3f5c05ca5d5931137d2826fe6c9a5df9a91dac3ccf9dbb03e4dc6a69eb45",
+    "releaseNotes":  "v0.3.650\r\n\r\n- 자동으로 열린 일정표 화면 보호기에서 마우스 커서를 숨깁니다.\r\n- 화면 보호기 안의 버튼 위에서도 손 모양 커서가 나오지 않도록 창 전체에 적용합니다.\r\n- 마우스 이동/키 입력으로 해제하면 원래 작업 화면의 커서를 사용합니다.\r\n- 커서 숨김은 해당 창에만 적용합니다. 직접 연 일정표, 다른 창 및 Windows 전역 커서는 변경하지 않습니다.\r\n- 화면 보호기 기본 꺼짐, 사용자 선택, 대기 시간 및 업데이트 동작은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.650/MiraeLanMessenger_0.3.650.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.650/MiraeLanMessenger_Setup.exe"
 }
