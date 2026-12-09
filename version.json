@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.646",
-    "package":  "MiraeLanMessenger_0.3.646.zip",
-    "sha256":  "7c1dbd89a04556ed82c3b73ccc935c51e77c26b224297d12951c6e836f7c00dd",
-    "publishedAtUtc":  "2026-12-09T01:13:22.1903645+00:00",
+    "version":  "0.3.647",
+    "package":  "MiraeLanMessenger_0.3.647.zip",
+    "sha256":  "5538471f2d53e6a51da04bd562cfa240238e88f13a70277c6f5c57ee94bf1cc1",
+    "publishedAtUtc":  "2026-12-09T01:51:56.2876537+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "627f80abefff5af886ee54a69aa1af617ec6c61dce1bf5a07cdeac9a1f45c05a",
-    "releaseNotes":  "v0.3.646\r\n\r\n- 시간을 지정하지 않은 행사는 달력에 행사명만 표시합니다.\r\n- 시간 미지정 문구와 해당 시간 줄의 여백을 제거했습니다. 우측 일정 카드에도 동일 적용합니다.\r\n- 시간을 지정한 행사와 일반/공용 회의는 기존 시간 표시를 유지합니다.\r\n- 저장 데이터, 상세 화면의 시간 상태, 우클릭 삭제 및 긴 제목 표시 기능은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.646/MiraeLanMessenger_0.3.646.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.646/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "1b39b2dd548aee6343aaab4166e512f88940bf3a8d1a5199b0a4ac806dd2341d",
+    "releaseNotes":  "v0.3.647\r\n\r\n- 외래진료·RM OFF·그랜드라운딩 위 구분선을 제거했습니다.\r\n- 일정표를 켜둔 PC에서는 정상 자동 업데이트 확인 주기를 5분에서 30초로 단축합니다.\r\n- 일정표만 표시 중인 경우에는 활성 창으로 인한 유휴 대기를 하지 않고 준비된 업데이트로 전환합니다.\r\n- 예약 입력·상세·설정·우클릭 메뉴·삭제 확인 중에는 기존 입력 대기 규칙을 유지합니다.\r\n- 업데이트 전 창 위치와 전체화면 상태를 저장하고, 재시작 후 기존 복원 경로로 다시 엽니다.\r\n- 자동 업데이트 사용 여부 설정은 변경하지 않습니다. 자동 업데이트가 꺼져 있으면 켜야 합니다.\r\n- 다운로드/검증 실패의 재시도 간격과 사용 권한은 유지합니다.\r\n- 사용자 PC에서 발생한 원인은 실행 로그가 없어 확정하지 못했습니다. 수동 성공만으로 전체화면 차단 여부는 단정할 수 없습니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.647/MiraeLanMessenger_0.3.647.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.647/MiraeLanMessenger_Setup.exe"
 }
