@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.650",
-    "package":  "MiraeLanMessenger_0.3.650.zip",
-    "sha256":  "d7e24a4b5c658b581036cd2bebff62fb630a7e1cc91bd148e301f8149165e6ab",
-    "publishedAtUtc":  "2026-12-09T03:41:54.9897849+00:00",
+    "version":  "0.3.651",
+    "package":  "MiraeLanMessenger_0.3.651.zip",
+    "sha256":  "b3776c8716e4c1403c0e0acf53069c7cf552026b7460cbd49c03d98821d742e5",
+    "publishedAtUtc":  "2026-12-09T05:31:53.5768891+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "1acb3f5c05ca5d5931137d2826fe6c9a5df9a91dac3ccf9dbb03e4dc6a69eb45",
-    "releaseNotes":  "v0.3.650\r\n\r\n- 자동으로 열린 일정표 화면 보호기에서 마우스 커서를 숨깁니다.\r\n- 화면 보호기 안의 버튼 위에서도 손 모양 커서가 나오지 않도록 창 전체에 적용합니다.\r\n- 마우스 이동/키 입력으로 해제하면 원래 작업 화면의 커서를 사용합니다.\r\n- 커서 숨김은 해당 창에만 적용합니다. 직접 연 일정표, 다른 창 및 Windows 전역 커서는 변경하지 않습니다.\r\n- 화면 보호기 기본 꺼짐, 사용자 선택, 대기 시간 및 업데이트 동작은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.650/MiraeLanMessenger_0.3.650.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.650/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "3ce5b2f9fc9e32632455c24d3a0c5507db8ae8099fec02a47294a1de49aa922d",
+    "releaseNotes":  "v0.3.651\r\n\r\n- PT 연차·반차 회색 타임과 방문재활 보라색 타임의 잔여 환자를 회진표·그랜드라운딩에서 제외합니다.\r\n- 대체받은 치료사의 실제 배정과 시간은 유지합니다. 빨간 잔여 표시가 정상 대체 배정을 삭제하지 않습니다.\r\n- 이름 칸의 회색 여부와 관계없이 타임별 색상을 사용합니다. 반차는 해당 타임만 제외합니다.\r\n- 흰색·채우기 없음·기존 옅은 회색 빈칸은 치료로 만들지 않습니다.\r\n- 기존 OT 및 화면 보호기 커서 숨김 기능은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.651/MiraeLanMessenger_0.3.651.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.651/MiraeLanMessenger_Setup.exe"
 }
