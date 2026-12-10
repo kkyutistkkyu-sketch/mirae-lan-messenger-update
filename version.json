@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.653",
-    "package":  "MiraeLanMessenger_0.3.653.zip",
-    "sha256":  "a4c273dd9f9c50fb2724fb7dfad70e0de6462956cae7e045caf866ad6624ecf2",
-    "publishedAtUtc":  "2026-12-09T06:41:59.3875590+00:00",
+    "version":  "0.3.654",
+    "package":  "MiraeLanMessenger_0.3.654.zip",
+    "sha256":  "0609ab5e6431a3d0ee410ed9f2435edf7c13605b5f945b6d597ef5de6ad5660b",
+    "publishedAtUtc":  "2026-12-10T07:31:12.5586500+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "035056b48612f8100d7084342a855652ef239d4cb7f7382bb91b80e7fb55a073",
-    "releaseNotes":  "v0.3.653\r\n\r\n- 근무표가 미출근(/)이고 등록 치료 건수가 0이면 치료통계 화면·엑셀에 /로 표시합니다.\r\n- 출근일의 0은 그대로 표시합니다. 미출근일에 양수 건수가 있으면 숨기지 않고 차이 검토 대상으로 유지합니다.\r\n- 입력된 치료 건수는 지우지 않습니다. 근무를 출근으로 수정하면 기존 0 표시가 복원됩니다.\r\n- 미출근·주말은 기존 평일 평균 산정에서 제외됩니다. 평균 계산식 자체는 변경하지 않습니다.\r\n- 652 원본·다운로드 파일 보존 및 내부 캐시 정리 기능은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.653/MiraeLanMessenger_0.3.653.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.653/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "51eff2249c47b00d8e69e5f89e1291798b2a4fac41ce15d797eff5aff783e97a",
+    "releaseNotes":  "v0.3.654\r\n\r\n- 공통 중계 연결의 0.9초 제한을 수신 준비 최대 4초와 맞도록 6초로 조정했습니다. 직접 연결은 1.5초 기다린 뒤 중계를 시도합니다(상위 취소 제한은 유지).\r\n- 수신 대기 연결이 교체되는 짧은 공백은 최대 0.8초 기다립니다.\r\n- 중계 상태 조회의 일시적인 실패 2회는 기존 수신 연결을 유지하며 재시도합니다. 지속 실패는 기존 재연결 절차를 사용합니다.\r\n- 중계 IP/포트 변경 시 작업을 새 주소로 다시 연결합니다.\r\n- 오프라인 표시만으로 연결 시도를 막지 않고 지정된 동일 사용자·장치로 인증된 연결을 시도합니다.\r\n- 대체 프로그램 meta/state 읽기 실패는 새 연결에서 1회 재시도합니다. 저장 요청은 자동 재전송하지 않습니다.\r\n- 대체 화면은 잠시 끊기면 기존 자료를 유지하고 수정 잠금·자동 재연결 안내를 표시합니다. 지속 실패는 오류로 표시합니다.\r\n- 환자시간표 연결 완료가 실시간 공유 연결 오류를 정상 표시로 덮어쓰지 않도록 했습니다.\r\n- 652 원본 보호와 653 미출근일 표시 수정은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.654/MiraeLanMessenger_0.3.654.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.654/MiraeLanMessenger_Setup.exe"
 }
