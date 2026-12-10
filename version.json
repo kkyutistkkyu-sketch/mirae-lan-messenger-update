@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.654",
-    "package":  "MiraeLanMessenger_0.3.654.zip",
-    "sha256":  "0609ab5e6431a3d0ee410ed9f2435edf7c13605b5f945b6d597ef5de6ad5660b",
-    "publishedAtUtc":  "2026-12-10T07:31:12.5586500+00:00",
+    "version":  "0.3.655",
+    "package":  "MiraeLanMessenger_0.3.655.zip",
+    "sha256":  "24e715bf3636ebf4fff758a27f3613b188c8dd62b9c1c3d40a3e3fd46a77e6f8",
+    "publishedAtUtc":  "2026-12-10T23:41:40.6699006+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "51eff2249c47b00d8e69e5f89e1291798b2a4fac41ce15d797eff5aff783e97a",
-    "releaseNotes":  "v0.3.654\r\n\r\n- 공통 중계 연결의 0.9초 제한을 수신 준비 최대 4초와 맞도록 6초로 조정했습니다. 직접 연결은 1.5초 기다린 뒤 중계를 시도합니다(상위 취소 제한은 유지).\r\n- 수신 대기 연결이 교체되는 짧은 공백은 최대 0.8초 기다립니다.\r\n- 중계 상태 조회의 일시적인 실패 2회는 기존 수신 연결을 유지하며 재시도합니다. 지속 실패는 기존 재연결 절차를 사용합니다.\r\n- 중계 IP/포트 변경 시 작업을 새 주소로 다시 연결합니다.\r\n- 오프라인 표시만으로 연결 시도를 막지 않고 지정된 동일 사용자·장치로 인증된 연결을 시도합니다.\r\n- 대체 프로그램 meta/state 읽기 실패는 새 연결에서 1회 재시도합니다. 저장 요청은 자동 재전송하지 않습니다.\r\n- 대체 화면은 잠시 끊기면 기존 자료를 유지하고 수정 잠금·자동 재연결 안내를 표시합니다. 지속 실패는 오류로 표시합니다.\r\n- 환자시간표 연결 완료가 실시간 공유 연결 오류를 정상 표시로 덮어쓰지 않도록 했습니다.\r\n- 652 원본 보호와 653 미출근일 표시 수정은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.654/MiraeLanMessenger_0.3.654.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.654/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "5c45ac0f62a8cc28ef301dc8a44ce3551b363bef9319335ad9a02b5f667d70aa",
+    "releaseNotes":  "v0.3.655\r\n\r\n- 메시지 전용 중계 수신 연결 2개와 처리 슬롯을 업무/파일 중계와 분리했습니다. 전용 연결에는 메시지만 허용합니다.\r\n- 인증된 중계 연결이 준비된 뒤에는 일반 연결 접수 슬롯을 반환하여 긴 파일/업무 요청이 새 연결을 막지 않도록 했습니다.\r\n- 메시지는 UDP 확인 응답과 TCP 경쟁 전송을 유지하며, 직접 연결 실패 시 메시지 중계 전환 대기를 350ms로 줄였습니다.\r\n- 메시지 연결 준비 제한(최대 20초)과 연결 후 수신 확인 제한(일반 4초/첨부 메타데이터 5초)을 분리했습니다. 이는 실패 시 최대 한도이며 정상 전송을 기다리게 하는 시간이 아닙니다.\r\n- 메시지 재전송 점검을 2초 주기의 별도 작업으로 분리했습니다. 타이핑/스크롤 중에도 작동하며 기존 수신자별 잠금·메시지 ID 중복 방지·전송 중단 처리를 유지합니다. 점검 중 전송이 오래 걸리면 다음 점검도 늦어질 수 있습니다.\r\n- 신규/기존 PC 모두 중계기에 저장된 사용자 명부를 인증된 TCP로 32명씩 동기화합니다. 완료 후 약 1분 간격으로 다시 확인하며, 오프라인 사용자를 온라인으로 표시하지 않습니다. 명시적 삭제 사용자는 제외됩니다.\r\n- 중계기 실행 중 버전이 바뀌어도 새 기능을 감지합니다. 명부 세대 및 장치 인증 검증을 유지합니다.\r\n- 보고장/환자시간표 조회도 연결 준비와 응답 제한을 분리했습니다. 평일·토요일 대체 및 업무 자료는 공통 중계 개선을 적용받습니다. 저장 요청을 임의로 자동 재실행하지 않습니다.\r\n- 652 원본 파일 보호, 653 미출근일 통계, 654 재연결 보완은 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.655/MiraeLanMessenger_0.3.655.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.655/MiraeLanMessenger_Setup.exe"
 }
