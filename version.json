@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.655",
-    "package":  "MiraeLanMessenger_0.3.655.zip",
-    "sha256":  "24e715bf3636ebf4fff758a27f3613b188c8dd62b9c1c3d40a3e3fd46a77e6f8",
-    "publishedAtUtc":  "2026-12-10T23:41:40.6699006+00:00",
+    "version":  "0.3.666",
+    "package":  "MiraeLanMessenger_0.3.666.zip",
+    "sha256":  "8ee3c181755a999412d85dae7f7ef3f38e0bdad10e007827267da78dee5dbb8f",
+    "publishedAtUtc":  "2026-12-11T06:56:22.0684714+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "5c45ac0f62a8cc28ef301dc8a44ce3551b363bef9319335ad9a02b5f667d70aa",
-    "releaseNotes":  "v0.3.655\r\n\r\n- 메시지 전용 중계 수신 연결 2개와 처리 슬롯을 업무/파일 중계와 분리했습니다. 전용 연결에는 메시지만 허용합니다.\r\n- 인증된 중계 연결이 준비된 뒤에는 일반 연결 접수 슬롯을 반환하여 긴 파일/업무 요청이 새 연결을 막지 않도록 했습니다.\r\n- 메시지는 UDP 확인 응답과 TCP 경쟁 전송을 유지하며, 직접 연결 실패 시 메시지 중계 전환 대기를 350ms로 줄였습니다.\r\n- 메시지 연결 준비 제한(최대 20초)과 연결 후 수신 확인 제한(일반 4초/첨부 메타데이터 5초)을 분리했습니다. 이는 실패 시 최대 한도이며 정상 전송을 기다리게 하는 시간이 아닙니다.\r\n- 메시지 재전송 점검을 2초 주기의 별도 작업으로 분리했습니다. 타이핑/스크롤 중에도 작동하며 기존 수신자별 잠금·메시지 ID 중복 방지·전송 중단 처리를 유지합니다. 점검 중 전송이 오래 걸리면 다음 점검도 늦어질 수 있습니다.\r\n- 신규/기존 PC 모두 중계기에 저장된 사용자 명부를 인증된 TCP로 32명씩 동기화합니다. 완료 후 약 1분 간격으로 다시 확인하며, 오프라인 사용자를 온라인으로 표시하지 않습니다. 명시적 삭제 사용자는 제외됩니다.\r\n- 중계기 실행 중 버전이 바뀌어도 새 기능을 감지합니다. 명부 세대 및 장치 인증 검증을 유지합니다.\r\n- 보고장/환자시간표 조회도 연결 준비와 응답 제한을 분리했습니다. 평일·토요일 대체 및 업무 자료는 공통 중계 개선을 적용받습니다. 저장 요청을 임의로 자동 재실행하지 않습니다.\r\n- 652 원본 파일 보호, 653 미출근일 통계, 654 재연결 보완은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.655/MiraeLanMessenger_0.3.655.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.655/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "df0accc67831195a1de5f54a0c779fe532fc7af88fc5302c1fdc4cd140d2d1b9",
+    "releaseNotes":  "v0.3.666\r\n\r\n- 운영 권한 모델과 631/634 검증용 모델을 동기화하여 CanRegisterWorkStaff 및 StaffRegistrationSignature 누락 컴파일 오류를 해결합니다.\r\n- 모델 일치 사전 검사에 두 검증 프로젝트를 추가하여 누락 재발을 차단합니다.\r\n- 665의 직원 전용 창·직위 전체 표시·간호 근무 조 입력 기능을 유지합니다. 운영 데이터는 삭제하거나 초기화하지 않습니다.\r\n- 사원증 검증은 사진 저장 후 최신 계정 리비전을 다시 읽어 권한을 변경하도록 보정했습니다. 운영 코드의 동시 수정 방지는 유지합니다.\r\n- 결재 검증의 과거 본인 선택 금지 조건을 현재 동작에 맞추고, 본인 수신·서명·다음 결재자 전달을 확인합니다.\r\n- 통합 검증에서 직원 정보 변경 후 최신 계정 버전을 사용하며, 근무표 출력 검사를 현재의 16명 단위 분할·A4 가로 규칙에 맞췄습니다.\r\n- 구형 근무표 초안에 행 데이터가 없더라도 다른 달 근무표 저장·연동이 실패하지 않도록 보완했습니다.\r\n- 병동 권한 검증 모델의 nullable 선언도 운영 모델 비교 형식에 맞춰 재생성했습니다.\r\n- 드래그 선택 복사와 메시지 복사 시 LF/CR 및 문단 구분자를 Windows CRLF로 정규화합니다. 원문과 기호·이모지는 유지합니다.\r\n- 일반 텍스트 선택 복사에도 공통 복사 처리를 적용합니다.\r\n- 미확인 공지 상단을 기존 파란색 테마로 바꾸고 우측 미래병원 로고, 구분선, 버튼의 정렬·색상·마우스/키보드 상태를 정리합니다.\r\n- 공개 버전은 0.3.666으로 유지하며 내부 빌드 구분은 0.3.666-emr-clipboard-notice-r2입니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.666/MiraeLanMessenger_0.3.666.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.666/MiraeLanMessenger_Setup.exe"
 }
