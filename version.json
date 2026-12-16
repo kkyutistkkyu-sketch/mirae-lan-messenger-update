@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.676",
-    "package":  "MiraeLanMessenger_0.3.676.zip",
-    "sha256":  "aa2009dd4ead3e605608c994a3a3f9b8010888a3b715a266cf17e99b32c49a2f",
-    "publishedAtUtc":  "2026-12-16T07:42:16.4117034+00:00",
+    "version":  "0.3.677",
+    "package":  "MiraeLanMessenger_0.3.677.zip",
+    "sha256":  "b1f6559ad0df645da765ab7fc0260c9de65df9f974050487edc835ba3384954a",
+    "publishedAtUtc":  "2026-12-16T23:14:22.7768271+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "4008ac40f29c934252425e9a1916b519614fb0d6b53a5fe29e22b97b6e9416dc",
-    "releaseNotes":  "v0.3.676\r\n\r\n- 회진표·그랜드라운딩의 주간 표기에서 공통 기구 위치를 다른 기구에 붙이던 오류 수정.\r\n- 슬라이딩-1 + 기구(SB)(월·수·목), 10층 모닝워크(화·금) 예시는 슬라이딩-1(월,수,목) / 모닝워크(10F)(화,금)으로 출력.\r\n- 선택일의 실제 치료는 해당 요일 기준이며 실별 최신 시간표의 당일 대체가 있으면 대체 치료만 반영.\r\n- 675 기능 유지. 저장된 원본 시간표를 다시 읽도록 업데이트 후 회진표를 새로고침하세요.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.676/MiraeLanMessenger_0.3.676.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.676/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "9510b0860a93de32c68274300c6bf4a3a1ec0ab66a51a0089486e7f37ea1de82",
+    "releaseNotes":  "v0.3.677\r\n\r\n- 전자결재 결재자 후보에서 메신저 관리자 계정을 제외합니다. 일반 직원 계정은 유지합니다.\r\n- 신청서 미리보기·인쇄 제목의 최대 크기를 36px에서 32px로 줄입니다. 긴 제목 한 줄 맞춤과 결재란 크기는 유지합니다.\r\n- 입원·퇴원 목록 순서: 병동 / 환자 이름 / RM / 호실 / 사유 / 시간. 사유는 일정표와 같은 입원 병원·퇴원 재활계획 값을 사용합니다.\r\n- 외진·전실 날짜 이동 화살표를 가운데 정렬하고, 미니모드에서 달력 내부 버튼을 날짜 도구로 잘못 처리하지 않도록 제한합니다.\r\n- 부서장 전체 업무의 엑셀·PDF·백업 내보내기를 상단 다운로드 표시줄에 연결합니다. 저장 완료 후 파일 열기·폴더 열기를 제공합니다. 취소하면 저장하지 않습니다.\r\n- 다운로드 표시줄의 닫기 X를 중앙 정렬 도형으로 변경합니다.\r\n- 미래워크 사용자 변경 버튼을 초록색으로 변경합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.677/MiraeLanMessenger_0.3.677.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.677/MiraeLanMessenger_Setup.exe"
 }
