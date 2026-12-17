@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.677",
-    "package":  "MiraeLanMessenger_0.3.677.zip",
-    "sha256":  "b1f6559ad0df645da765ab7fc0260c9de65df9f974050487edc835ba3384954a",
-    "publishedAtUtc":  "2026-12-16T23:14:22.7768271+00:00",
+    "version":  "0.3.678",
+    "package":  "MiraeLanMessenger_0.3.678.zip",
+    "sha256":  "d554575c1115f15c3b64478ca2c0a2540736fcba488d0b6d8a3065a00142442f",
+    "publishedAtUtc":  "2026-12-17T01:21:36.6971449+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "9510b0860a93de32c68274300c6bf4a3a1ec0ab66a51a0089486e7f37ea1de82",
-    "releaseNotes":  "v0.3.677\r\n\r\n- 전자결재 결재자 후보에서 메신저 관리자 계정을 제외합니다. 일반 직원 계정은 유지합니다.\r\n- 신청서 미리보기·인쇄 제목의 최대 크기를 36px에서 32px로 줄입니다. 긴 제목 한 줄 맞춤과 결재란 크기는 유지합니다.\r\n- 입원·퇴원 목록 순서: 병동 / 환자 이름 / RM / 호실 / 사유 / 시간. 사유는 일정표와 같은 입원 병원·퇴원 재활계획 값을 사용합니다.\r\n- 외진·전실 날짜 이동 화살표를 가운데 정렬하고, 미니모드에서 달력 내부 버튼을 날짜 도구로 잘못 처리하지 않도록 제한합니다.\r\n- 부서장 전체 업무의 엑셀·PDF·백업 내보내기를 상단 다운로드 표시줄에 연결합니다. 저장 완료 후 파일 열기·폴더 열기를 제공합니다. 취소하면 저장하지 않습니다.\r\n- 다운로드 표시줄의 닫기 X를 중앙 정렬 도형으로 변경합니다.\r\n- 미래워크 사용자 변경 버튼을 초록색으로 변경합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.677/MiraeLanMessenger_0.3.677.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.677/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "8b813bafb91850958faff654a6cd3356088118e627d81f451bb30af7dcc473a9",
+    "releaseNotes":  "v0.3.678\r\n\r\n- 서식을 선택하고 위로/아래로: 선택한 카테고리 안에서 서식 순서를 변경합니다.\r\n- 카테고리 제목을 선택하고 위로/아래로: 카테고리 전체 순서를 변경합니다.\r\n- 드래그: 대상 행의 위쪽/아래쪽에 놓아 앞/뒤로 이동합니다. 서식을 카테고리 제목에 놓으면 해당 분류 끝으로 이동합니다.\r\n- 카테고리 추가, 이름 변경, 선택 서식의 카테고리 이동을 지원합니다. 빈 카테고리도 저장됩니다.\r\n- 사용 승인/검토 상태는 이동해도 유지됩니다. 검토 중인 서식은 ‘사용’으로 승인하면 왼쪽 해당 카테고리에 나타납니다.\r\n- 버튼과 드롭다운 높이를 36으로 맞추고 세로 중앙 정렬을 적용했습니다.\r\n- 저장된 분류명과 순서는 직원용 미래워크 서식함에도 반영됩니다.\r\n- 업무 처리용 원래 분류는 보존하여 근무표·물품청구 기능과 기존 문서에 영향을 주지 않습니다.\r\n- 다른 PC의 변경이 먼저 저장된 경우 새로고침을 요청하여 덮어쓰기를 방지합니다.\r\n- 표시 이름이 ‘미래병원 관리 서버’인 항목은 직원·즐겨찾기·사용자 선택 목록에서 제외합니다. 기존 대화 기록과 실제 중계 설정은 삭제하지 않습니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.678/MiraeLanMessenger_0.3.678.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.678/MiraeLanMessenger_Setup.exe"
 }
