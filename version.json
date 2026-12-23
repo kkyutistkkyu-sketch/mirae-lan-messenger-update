@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.680",
-    "package":  "MiraeLanMessenger_0.3.680.zip",
-    "sha256":  "b60e48c0b7f8406f16ea3e0a9d1c7dc3613fc69538e4f8bd152da99c299e8997",
-    "publishedAtUtc":  "2026-12-23T02:39:44.6190417+00:00",
+    "version":  "0.3.681",
+    "package":  "MiraeLanMessenger_0.3.681.zip",
+    "sha256":  "ac263ba1e5c593d396c60fe6e967939fdbc43a5603206b2b621be485c86beb63",
+    "publishedAtUtc":  "2026-12-23T04:12:26.1358809+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "ab3741de8ddbf5d1a4ec19da17317b968697fc21093c2c29aa0dcd662ce63d71",
-    "releaseNotes":  "v0.3.680\r\n\r\n- 이미지 미리보기 상단과 우클릭 메뉴에서 좌우 90도 회전합니다. Ctrl+R은 오른쪽, Ctrl+Shift+R은 왼쪽입니다.\r\n- 이미지 저장·현재 이미지 저장·전체 이미지 저장·복사는 각 사진에 선택한 회전 방향을 적용합니다. 사진을 넘겼다가 돌아와도 창이 열려 있는 동안 회전을 유지합니다. 화면 맞춤은 회전된 가로·세로 크기를 기준으로 계산합니다.\r\n- 받은 원본과 메시지 첨부 자료는 회전만으로 변경하지 않습니다. 사용자가 저장한 파일에 회전을 반영합니다.\r\n- 병동의 ‘변동 있음’ 배지와 열리는 내역 창은 선택한 일정일의 저장된 전체 수정·삭제 이력을 표시합니다. 예전 변경도 표시하며, 환자 행의 노란 강조는 기존대로 24시간 후 해제합니다. 병동·주치의·날짜 필터와 이력 삭제 정책을 유지합니다.\r\n- 화면 보호기·잠금 해제 후에는 새 화면 합성 단계를 기다리고 수신창을 표시하도록 보완했습니다. 비동기 대기 후 창 상태 확인은 UI 스레드에서 수행합니다. 일반 수신·읽음·통합 기준은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.680/MiraeLanMessenger_0.3.680.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.680/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "4928b88bdd75f49532f0b84afa467765e80a05a9780b99f91a52fc51638a2ac9",
+    "releaseNotes":  "v0.3.681\r\n\r\n- 미리보기 상단의 좌우 **회전** 버튼을 수정했습니다.\r\n- 글꼴 문자 기호 대신 대칭 벡터 회전 아이콘을 사용합니다. ‘왼쪽 회전’·‘오른쪽 회전’ 이름을 표시합니다.\r\n- 두 버튼을 같은 크기의 남색 둥근 사각형으로 맞추고 아이콘·글자를 고정된 칸에 수직 정렬했습니다.\r\n- 좁은 창에서는 회전 버튼 두 개가 함께 다음 줄로 이동합니다.\r\n- 왼쪽/오른쪽 90도 회전, 단축키, 저장·복사 및 R1 관리자 설치·공지 닫기 열람 처리를 포함합니다.\r\n- R2 검증 결과: validation/release_681_r2/RESULTS.md\r\n- 관리자 설치: 기존 관리자 ID·비밀번호를 PC에서 한 번 확인합니다. 추가 시리얼, 이메일, 중앙 서버 인증 없이 보호된 설치 확인 정보를 다음 단계로 전달합니다.\r\n- 신규 PC에서 올바른 비밀번호를 처음 입력했을 때, 아직 없는 로그인 실패 기록 폴더를 정리하다 예외가 발생하는 오류를 재현해 수정했습니다. 기존 테스트는 먼저 오입력을 해 폴더가 생성된 뒤 성공 로그인을 검사하여 이 경우를 놓쳤습니다.\r\n- 비동기 PC 정보 저장 중 설치 잠금의 소유 스레드가 달라져 오류가 날 수 있는 흐름을 전용 스레드로 분리했습니다. 잠깐 겹친 설치 확인은 최대 5초 기다리며, 잠금 해제까지 끝난 뒤 성공을 반환합니다.\r\n- 실패하면 가려진 비밀번호 입력을 그대로 두고 오류 창을 표시합니다. 빈 응답도 오류 코드와 함께 표시합니다. 성공한 경우에만 입력칸을 지웁니다. 처리 중 입력 변경·중복 실행을 차단합니다.\r\n- 비밀번호 오류와 PC 정보/파일 처리 오류를 구분합니다. 예외 단계·종류·코드는 installer-activation.log에 기록하며 계정·비밀번호·시리얼·예외 메시지는 기록하지 않습니다.\r\n- 기존 비밀번호 확인, 5회 실패 시 30초 제한, 사용자/PC에 묶인 설치 확인 및 설치 파일 확인은 유지합니다.\r\n- 사진 이전·다음: 같은 크기의 남색 원형 버튼과 흰색 벡터 화살표로 변경했습니다. 비율 확대·서로 다른 이동 보정을 제거했습니다. 클릭, 키보드 이동, 회전 저장 동작은 유지합니다.\r\n- 원내 공지 수신창·상세창에서 ‘닫기’를 누르면 기존 열람 저장/목록 갱신 경로를 호출한 뒤 닫습니다. 모아보기에서는 표시된 목록만 처리합니다. 저장 실패 시 창을 유지해 다시 시도할 수 있습니다. 자동 종료는 읽음으로 처리하지 않습니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.681/MiraeLanMessenger_0.3.681.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.681/MiraeLanMessenger_Setup.exe"
 }
