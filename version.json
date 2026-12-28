@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.686",
-    "package":  "MiraeLanMessenger_0.3.686.zip",
-    "sha256":  "f7be2b46b359b5d5b3cb0c02974119e359cfe4e9342003fa4c78753f972c2ee4",
-    "publishedAtUtc":  "2026-12-28T04:49:42.6359828+00:00",
+    "version":  "0.3.687",
+    "package":  "MiraeLanMessenger_0.3.687.zip",
+    "sha256":  "fc231ce0027242ea82497de881b2f4ef19c5ad42e13e323ae6831c50214b0ff2",
+    "publishedAtUtc":  "2026-12-28T08:09:16.3483260+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "b66e92d7a5eb6dbdee9fe9b1a32ca7df255d56bd499fc18b2ba6ac9294a9f3e4",
-    "releaseNotes":  "v0.3.686\r\n\r\n- CREATE_GITHUB_UPDATE.cmd 실행 중 release_681 검사에서 중단되는 문제를 수정했습니다. 686 R1의 버튼은 44px, 아이콘 영역은 20px인데 검사는 과거 48px/24px 값에 고정되어 있었습니다.\r\n- 실제 버튼의 같은 너비·높이·최소 크기, 원형 반경, 콘텐츠 중앙 정렬, 화살표 좌우 대칭·수직 중앙·그리기 영역을 검사하도록 변경했습니다.\r\n- 잘못된 크기·원형 반경·화살표 방향·수직 정렬을 주입하면 검사에서 거부되는지도 확인합니다. 기존 48px/24px 디자인도 같은 구조 기준을 충족하면 통과합니다.\r\n- 배포 검사 실행 목록과 실패 시 중단 처리는 그대로 유지합니다.\r\n- 사진 미리보기 화면·마우스 동작·다른 업무 기능은 R1 소스 그대로입니다.\r\n- 사진 배경을 흰색으로 변경했습니다. 도구 모음·썸네일·하단 정보도 밝은 배경으로 정리했으며, 저장·복사 등 주요 기능은 유지합니다.\r\n- 기본 상태에서는 좌우에 각각 68 DIP의 실제 여백을 확보합니다. 화살표가 숨겨져도 여백을 유지하므로 사진 위치와 맞춤 배율이 흔들리지 않습니다.\r\n- 미리보기 영역이 가로 720 DIP 또는 세로 300 DIP 미만이면 좌우 여백을 해제하고 화살표를 사진 위에 겹칩니다. 다시 커지면 여백 배치로 돌아갑니다. 사진 표시 영역의 크기를 기준으로 하므로 Windows 배율에도 같은 비율로 적용됩니다.\r\n- 최소 창 너비를 520 DIP로 줄여 좁은 창에서도 사용할 수 있게 했습니다. 상단 기능은 줄바꿈으로 유지합니다.\r\n- 화살표는 44 DIP의 흰색 원형 버튼, 옅은 회색 테두리, 차분한 회색 선으로 변경했습니다. 마우스를 올리면 선과 테두리가 약간 진해집니다.\r\n- 미리보기 영역 진입 시 화살표가 나타나고, 영역을 벗어나거나 약 3초간 움직임이 없으면 숨깁니다. 자동 숨김 후에는 마우스를 움직이면 다시 표시합니다. 버튼 위에 마우스가 있는 동안은 클릭할 수 있도록 유지합니다.\r\n- 사진 클릭으로 숨김·표시를 번갈아 전환합니다. 클릭으로 숨긴 경우 사진 안에서 살짝 움직이는 것으로 곧바로 나타나지 않으며, 다시 클릭하거나 영역 밖으로 나갔다 들어오면 표시합니다.\r\n- 확대·축소·회전·드래그 중에는 버튼을 숨깁니다. 드래그를 놓는 순간 다시 나타나지 않으며, 이후 마우스 이동 또는 클릭으로 표시할 수 있습니다.\r\n- 화살표 표시 시 짧은 페이드 효과를 적용합니다. 숨길 때는 즉시 제거하고 마우스 입력도 받지 않게 해 사진을 가리지 않습니다.\r\n- 타이머는 표시 중 하나만 작동하고, 숨김·창 닫기 시 정지합니다. 사진 원본·회전 저장·복사·키보드 탐색과 다른 업무 기능은 유지합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.686/MiraeLanMessenger_0.3.686.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.686/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "377bf58903e14ce049d52d593a2b672fb3b20b32c27a0ba81df0466b7bd67e2e",
+    "releaseNotes":  "v0.3.687\r\n\r\n- 사용자 첨부 색상을 픽셀로 확인한 RGB(245, 245, 245), #F5F5F5를 미리보기 배경과 좌우 여백에 적용했습니다. 창·뷰포트·스크롤 영역이 같은 브러시를 사용합니다.\r\n- 좌우 화살표는 큰 정사각형 내부의 고정 좌표 대신 실제 선의 외곽 크기(8×14 DIP, 둥근 선 두께 2 DIP)를 기준으로 배치합니다. 양쪽의 선은 서로 대칭이며 원형 버튼 중앙에 정렬합니다.\r\n- 화살표·콘텐츠·원형 표면에서 각각 별도로 픽셀 반올림하지 않도록 해 Windows 배율에 따른 중심 위치 차이를 줄였습니다.\r\n- 44×44 DIP 원형 버튼과 차분한 회색 선·옅은 테두리·마우스를 올렸을 때 강조되는 디자인을 유지합니다.\r\n- 기본 좌우 여백, 작은 창에서 사진 위에 겹치는 배치, 클릭 표시 전환, 영역 진입 시 표시, 이탈·3초 유휴 시 숨김을 유지합니다.\r\n- 사진 원본·회전·저장·복사·확대축소·드래그·실시간 동기화의 동작 코드는 변경하지 않았습니다.\r\n- 배포 검사는 새 벡터 외곽 배치와 기존 배치를 모두 검사하도록 보완했습니다. 잘못된 버튼 크기, 원형 반경, 화살표 방향, 정렬, 여백, 변형은 계속 실패 처리합니다. 기존 검사 실행 목록·실패 시 배포 중단도 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.687/MiraeLanMessenger_0.3.687.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.687/MiraeLanMessenger_Setup.exe"
 }
