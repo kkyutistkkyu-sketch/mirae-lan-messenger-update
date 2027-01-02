@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.695",
-    "package":  "MiraeLanMessenger_0.3.695.zip",
-    "sha256":  "717de0d092707e39364c5410bffd77a1ea2c76c3249e071f036a0f7444695704",
-    "publishedAtUtc":  "2027-01-01T14:01:54.3809192+00:00",
+    "version":  "0.3.696",
+    "package":  "MiraeLanMessenger_0.3.696.zip",
+    "sha256":  "61775e714b1e42ea9f938384e044687311fba9053e66e1e309ab6bfd55df4faa",
+    "publishedAtUtc":  "2027-01-02T02:06:50.4148254+00:00",
     "mandatory":  false,
     "minimumVersion":  "0.3.3",
     "installer":  "MiraeLanMessenger_Setup.exe",
-    "installerSha256":  "e3d602edf26ce5444f3bfdd30fd411770ae29369a781b70820195bb072b716be",
-    "releaseNotes":  "v0.3.695\r\n\r\n- 상단 `보관`과 미니·기본 화면 하단의 `보관 상태` 버튼은 메신저 관리자 로그인 중에만 표시합니다. 일반 사용자에게는 버튼과 그 빈 자리가 표시되지 않습니다.\r\n- 관리자 로그아웃·세션 만료 시 열린 보관 상태 창을 닫고 갱신을 중지합니다. 직접 조회와 창 생성도 관리자 인증을 확인하며, 조회 중 인증이 끝나면 결과를 화면에 전달하지 않습니다.\r\n- 미니·노트북 화면의 상단 `일정표`, `대화형`, `메시지형` 버튼이 잘리지 않도록 글자 길이와 여백에 맞춰 폭을 정합니다. 고정된 폭을 네 버튼으로 나누던 구성을 변경하고 한 줄 중앙 정렬과 충분한 높이를 유지했습니다.\r\n- 로그인 여부에 따라 보관 버튼이 추가되거나 사라지면 나머지 버튼과 검색 영역이 자연스럽게 재배치됩니다. 하단 버튼도 보이는 개수에 맞춰 정렬합니다.\r\n- 694 R2의 Windows 첨부 보호 검사 수정과 모든 기존 기능을 포함합니다. 메시지·첨부 자동 보관과 재시도는 일반 사용자에게도 계속 작동합니다.",
-    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.695/MiraeLanMessenger_0.3.695.zip",
-    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.695/MiraeLanMessenger_Setup.exe"
+    "installerSha256":  "0991815255da095b004c889843e00c57f9a8e9b3b01ff8764fd989643fad3a1a",
+    "releaseNotes":  "v0.3.696\r\n\r\n- 버전 번호는 0.3.696을 유지합니다. 화면과 BUILD_REVISION에서 R3를 구분합니다.\r\n- 시작 빌드에서 발생한 `Unguarded network client: NetworkService.RelayArchiveReads.cs`를 수정했습니다. 네트워크 보호 코드를 TCP 연결 생성 바로 앞에 두며 기존 검사와 격리 보호를 유지합니다.\r\n- GitHub 업데이트 호환성 검사도 시작 빌드와 같은 인코딩·사전 검사를 먼저 실행하여 컴파일 성공만으로 이 단계가 누락되지 않도록 했습니다.\r\n- 메신저의 보관 버튼과 중계기 설정의 보관·전송 내역 버튼이 동일한 관리자 전용 창을 엽니다. 기본 최대화이며, 이미 열려 있으면 같은 창을 사용합니다.\r\n- 예전 메시지의 재보관 시각으로 정렬하던 문제와 대기 내역을 완료 내역보다 먼저 붙이던 문제를 수정했습니다. 실제 발신 시각으로 통합 정렬하며, 1·2번 중계기를 함께 볼 때 다음 페이지도 같은 순서를 유지합니다.\r\n- 전체/메시지/파일/메시지만/파일만 탭, 발신자·수신자·본문·파일명, 발신/전달/열람/보관 시각을 표시합니다. 파일만 보낸 항목에는 불필요한 본문 표시가 없습니다.\r\n- 수신자 상태는 **열람 완료 / 전달 완료·미열람 / 미전달**로 구분합니다. 전달된 사람 전체, 수신 대기자 전체, 첨부 수신 대기 등도 필터로 조회할 수 있습니다. 수신 대기자는 전달됐지만 아직 열지 않은 사람을 포함합니다.\r\n- 항목 선택 후 ‘수신자·수신 대기자’로 전체 메시지의 수신자별 명단을 확인합니다. 전체 메시지의 배치 ID, 그룹 메시지의 메시지 ID로 연결하고 이름으로 추측해 묶지 않습니다.\r\n- 상세 확인, 캐시 정리, 완료 요약 삭제, 대기자료 보관 취소, 삭제·정리 이력을 같은 창에 연결했습니다. 정리/삭제에는 기존 관리자 확인 절차와 대상 PC 확인을 유지합니다.\r\n- 본문 전달 ACK를 실제 열람 시각으로 쓰지 않습니다. 수신 PC의 실제 열람 기록을 소량의 상태 정보로 동기화합니다. 파일 바이트를 다시 보내지 않습니다. 상대 PC도 R2 적용이 필요합니다.\r\n- 첨부 원본은 실제 수신 완료 후 기존 보호 규칙에 따라 정리합니다. 미열람자 명단은 디스크의 작은 확인 요약으로 별도 유지하여 완료 목록 200건 제한 때문에 빠지지 않습니다. 이 요약에는 이미지나 파일 원본이 들어가지 않습니다. 열람 확인 후 해당 대기 요약을 지우고 최근 완료 요약만 남깁니다.\r\n- 재보관 시 이미 확인된 전달·열람 시각을 유지합니다. 메시지 회수 시 완료 요약과 미열람 확인 요약도 함께 정리하며, 저장 실패 시 확인 응답 전에 다시 저장합니다.\r\n- 관리자 목록은 한 페이지 100건입니다. 첫 페이지의 활성 창에서만 30초마다 새로고침하고, 상세 확인 또는 과거 페이지를 보고 있으면 자동으로 화면을 바꾸지 않습니다. 닫기/로그아웃 시 조회를 중단합니다.\r\n- 보낸 지 7일 이상 된 보관 요청의 자동 재시도 중지, 원본 확인 필요 분리, 관리자 선택 재시도, 미수신 원본 보호는 유지합니다.",
+    "packageUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.696/MiraeLanMessenger_0.3.696.zip",
+    "installerUrl":  "https://github.com/kkyutistkkyu-sketch/mirae-lan-messenger-update/releases/download/v0.3.696/MiraeLanMessenger_Setup.exe"
 }
